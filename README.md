@@ -161,13 +161,3 @@ This algorithm guarantees solutions in 20 moves or fewer, typically finding solu
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## Acknowledgments
-
-- **Herbert Kociemba** for the two-phase algorithm
-- **Grubiks** for inspiration from their online solver interface
-- The Rubik's Cube community for algorithms and notation standards
-- **Flask** team for the excellent web framework
