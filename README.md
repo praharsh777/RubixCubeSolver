@@ -1,6 +1,5 @@
-# Rubik's Cube Solver 3x3x3
-
-A web-based Rubik's Cube solver with an intuitive HTML/CSS/JavaScript interface and Python backend. This solver uses the powerful Kociemba algorithm to find optimal solutions and provides an interactive interface for inputting cube configurations and viewing step-by-step solutions.
+# Rubik's Cube Solver
+An interactive web application for solving the Rubik’s Cube, built with a Python backend and a dynamic HTML/CSS/JavaScript interface. It leverages the Kociemba algorithm to deliver optimal solutions and allows users to input cube states and follow step-by-step solving instructions.
 
 ## Features
 
@@ -160,4 +159,5 @@ This algorithm guarantees solutions in 20 moves or fewer, typically finding solu
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
+
 
